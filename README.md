@@ -5,7 +5,7 @@
 
 ### • Data Analyst • Python Developer • SQL Developer 
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=AI+Developer;Data+Analyst;Python+Developer;Building+AI-Powered+Applications" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Data+Analyst;Python+Developer;SQL+Developer;Building+AI-Powered+Applications" alt="Typing SVG" />
 
 <br/>
 
